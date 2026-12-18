@@ -1,0 +1,11 @@
+- insert:
+    - id: ui-settings-account
+      name: dsh-account-balance-rows
+      config:
+        version: 1
+        step: done
+        purpose: null
+        process: standard
+        completion: skipped
+        usage: compact
+        developerTools: false

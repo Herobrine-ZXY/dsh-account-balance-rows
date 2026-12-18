@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Account balance rows",
+    "description": "Lists balances per configured model provider in Settings → Account, and adds a model visibility manager for the model picker."
+  }
+}

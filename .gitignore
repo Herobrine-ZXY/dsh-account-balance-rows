@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+*.bak
+*.bak-*
+*.orig
+lib/*.bak-*
+lib/*.orig
+.DS_Store
+Thumbs.db
