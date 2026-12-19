@@ -13,6 +13,7 @@ DeepSeek Harness（DSH）插件：把「设置 → 账号与余额」里的余�
   - 弹窗里 Tokens Anywhere 每个路由一个标签、且 Tokens Anywhere 合并行进不了弹窗——已合并并可用；
   - 手动添加、但不在模型探测目录里的模型（例如 `gpt-6.3-astra`）在弹窗里不显示——现在会与配置里的模型求并集，保存时保留。
 - **模型显示弹窗排序**：按模型家族分组，家族内按能力档位 → 版本号 → 提供商顺序（DeepSeek 账号最优先，其次官方 API，再次知名聚合平台、Cephalon、混合模型）排序。例如 GPT：Astra > Sol > Terra；Claude：Fable > Opus > Sonnet > Haiku；DeepSeek：Pro > Flash。
+- **统一命名**：模型显示弹窗和模型选择器里的模型名改为按模型 ID 生成的官方显示名（如 `gpt-6.3-astra` → `GPT-6.3 Astra`、`claude-fable-5-2` → `Claude Fable 5.2`、`deepseek-v4.1-flash` → `DeepSeek-V4.1-Flash`、`gemini-3.1-pro-preview` → `Gemini 3.1 Pro Preview`、`kimi-k3.1-pro-highspeed` → `Kimi K3.1 Pro Highspeed`），弹窗内鼠标悬停可看原始 ID / 提供商备注。
 - **性能**：启动约 0.3 秒后预热余额缓存、约 0.8 秒后后台并行预取所有模型列表（含 Tokens Anywhere 7 条路由）；模型列表缓存 5 分钟（保存/设置变更时清除）；余额探测结果主机端缓存 5 分钟；客户端每 30 秒后台预热一次（刷新按钮仍会强制重新探测）。
 
 ## 安装
