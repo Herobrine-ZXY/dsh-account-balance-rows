@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Account balance rows",
-    "description": "Lists balances per configured model provider in Settings → Account, and adds a model visibility manager for the model picker."
+    "title": "Account Balances by Provider",
+    "description": "Shows account balances per configured model provider in Settings → Account, including DeepSeek Account, ChatGPT Account, Cephalon, and Tokens Anywhere, and adds a model visibility manager for the model picker."
   }
 }

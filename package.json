@@ -1,6 +1,6 @@
 {
   "name": "dsh-account-balance-rows",
-  "description": "账号与余额：自动列出「设置 → 模型」里已添加的模型提供商，按提供商逐行显示余额（本地覆盖内置账号设置页）",
+  "description": "Per-provider account balances in Settings → Account for configured model providers, with a model visibility manager for the model picker.",
   "version": "0.1.0",
   "publishConfig": {
     "access": "public"

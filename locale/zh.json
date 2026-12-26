@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "账号与余额（按提供商分行）",
-    "description": "在设置 → 账号与余额里按已配置的模型提供商逐行显示余额，并提供模型显示管理弹窗。"
+    "title": "账号与余额（按提供商）",
+    "description": "在「设置 → 账号与余额」中按已配置的模型提供商逐行显示余额，包括 DeepSeek Account、ChatGPT Account、Cephalon、Tokens Anywhere 等，并提供模型显示管理弹窗，可控制模型选择器中显示哪些模型。"
   }
 }
